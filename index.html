@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Project - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-50">
+
+<header class="bg-blue-600 text-white shadow-md">
+    <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-600 font-bold">N</div>
+            <span class="text-xl font-bold tracking-tight">NewsApp</span>
+        </div>
+        <ul class="hidden md:flex space-x-8 font-medium text-sm">
+            <li><a href="index.html" class="hover:text-blue-200 transition">Home</a></li>
+            <li><a href="standings.html" class="hover:text-blue-200 transition">Standings</a></li>
+            <li><a href="matches.html" class="hover:text-blue-200 transition">Matches</a></li>
+            <li><a href="stats.html" class="hover:text-blue-200 transition">Stats</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+    <!-- News-->
+    <main class="lg:col-span-8 space-y-12">
+        <section>
+            <h2 class="text-2xl font-bold mb-6 border-l-4 border-blue-600 pl-3 uppercase">Politics</h2>
+            <div id="politics-news" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </section>
+
+        <section>
+            <h2 class="text-2xl font-bold mb-6 border-l-4 border-orange-500 pl-3 uppercase">Sports</h2>
+            <div id="sports-news" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </section>
+
+        <section>
+            <h2 class="text-2xl font-bold mb-6 border-l-4 border-green-600 pl-3 uppercase">Economy</h2>
+            <div id="economy-news" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </section>
+    </main>
+
+    <!-- ASIDE -->
+    <aside class="lg:col-span-4 space-y-6">
+
+        <!-- Weather -->
+        <div class="bg-white p-6 rounded-xl shadow-md border border-gray-100">
+            <h3 class="font-bold text-gray-700 mb-4 border-b pb-2 text-sm uppercase">Weather</h3>
+            <div class="flex items-center justify-between">
+                <div>
+                    <p id="city-display" class="text-gray-500 text-sm italic">Locating...</p>
+                    <span id="temp-display" class="text-4xl font-bold text-gray-800">--°C</span>
+                </div>
+                <div id="weather-icon" class="text-5xl"></div>
+            </div>
+        </div>
+
+        <!-- Exchange Rates -->
+        <div class="bg-white p-6 rounded-xl shadow-md border border-gray-100">
+            <h3 class="font-bold text-gray-700 mb-4 border-b pb-2 text-sm uppercase">Exchange Rates</h3>
+            <div class="space-y-3">
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-medium">USD</span>
+                    <span id="usd-rate" class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-bold">--.-- EGP</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-medium">SAR</span>
+                    <span id="sar-rate" class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-bold">--.-- EGP</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Live Matches -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-gray-700 mb-4 text-sm uppercase tracking-widest border-b pb-2 text-red-600 flex items-center gap-2">
+                <span class="w-2 h-2 bg-red-600 rounded-full animate-pulse"></span> 
+                LIVE MATCHES
+            </h3>
+            <div id="live-matches-container" class="space-y-4"></div>
+        </div>
+
+    </aside>
+</div>
+<script src="./index.js"></script>
+</body>
+</html>

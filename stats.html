@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Project - Stats</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+<header class="bg-blue-600 text-white shadow-md">
+    <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-600 font-bold">N</div>
+            <span class="text-xl font-bold tracking-tight">NewsApp</span>
+        </div>
+        <ul class="hidden md:flex space-x-8 font-medium text-sm">
+            <li><a href="index.html" class="hover:text-blue-200 transition">Home</a></li>
+            <li><a href="standings.html" class="hover:text-blue-200 transition">Standings</a></li>
+            <li><a href="matches.html" class="hover:text-blue-200 transition">Matches</a></li>
+            <li><a href="stats.html" class="text-blue-200 border-b-2 border-white pb-1">Stats</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container mx-auto px-4 py-8">
+    <h1 class="text-3xl font-bold text-center mb-10 text-gray-800 uppercase tracking-widest">LEAGUE STATISTICS</h1>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+
+        <section class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+            <div class="bg-blue-50 p-4 border-b flex justify-between items-center">
+                <h2 class="font-bold text-blue-800 uppercase">TOP SCORERS</h2>
+                <select id="sort-scorers" class="border border-gray-300 rounded-lg px-4 py-1 text-sm">
+                    <option value="goals">Sort by Goals</option>
+                </select>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead class="bg-gray-100">
+                        <tr>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600">#</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600">PLAYER</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600 text-center">TEAM</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600 text-center">GOALS</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600 text-center">Y</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600 text-center">R</th>
+                        </tr>
+                    </thead>
+                    <tbody id="top-scorers-body" class="divide-y divide-gray-100"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+            <div class="bg-red-50 p-4 border-b">
+                <h2 class="font-bold text-red-800 uppercase">YELLOW & RED CARDS</h2>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead class="bg-gray-100">
+                        <tr>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600">#</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600">PLAYER</th>
+                            <th class="p-4 text-xs font-bold uppercase text-gray-600 text-center">TEAM</th>
+                            <th class="p-4 text-xs font-bold uppercase text-yellow-600 text-center">YELLOW</th>
+                            <th class="p-4 text-xs font-bold uppercase text-red-600 text-center">RED</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cards-body" class="divide-y divide-gray-100"></tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+</main>
+
+
+<script src="./stats.js"></script>
+</body>
+</html>
